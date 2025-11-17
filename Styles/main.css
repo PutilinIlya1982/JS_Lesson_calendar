@@ -1,0 +1,67 @@
+body {
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+h1 {
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    color:#8A2BE2;
+}
+.container {
+    max-width: 1980px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    justify-items: center;
+    gap: 15px;
+    background-color: #8A2BE2;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+table {
+    border-radius: 0px 0px 5px 5px ;
+    background-color: #E6E6FA;
+    width: 300px;
+    height: 200px;
+}
+caption {
+    border-radius: 5px 5px 0px 0px;
+    background-color: #D8BFD8;
+    color: #8A2BE2;
+}
+th {
+    font-size: 15px;
+    text-align: center;
+    color: #9400D3;
+}
+td {
+    font-size: 12px;
+    text-align: center;
+}
+@media screen and (max-width: 1300px) {
+    .container {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+    }
+}
+@media screen and (max-width: 980px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(6, 1fr);
+    }
+}
+@media screen and (max-width: 670px) {
+    .container {
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(12, 1fr);
+    }
+}
+    
